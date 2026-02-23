@@ -1,0 +1,19 @@
+{
+  "name": "callmisssms",
+  "version": "1.0.0",
+  "description": "Missed call SMS auto-responder SaaS API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.97.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "twilio": "^5.12.2"
+  }
+}
